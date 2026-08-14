@@ -31,34 +31,31 @@ python main.py
 - Campo obligatorio vacío → se vuelve a solicitar.
 - Registro completo válido → se muestra el resumen con `f-strings` y `status: Open`.
 
-_(Aquí va el screenshot de la ejecución: `screenshots/ejercicio1.png`)_
-
 ### Ejercicio 2 - `02_menu_helpdesk.py`
 - Se registraron 3 tickets desde el menú.
 - Se buscó un ticket por solicitante (comparación sin distinguir mayúsculas/minúsculas).
 - Se mostró el resumen por prioridad antes de salir.
 
-_(Aquí va el screenshot de la ejecución: `screenshots/ejercicio2.png`)_
+
 
 ### Ejercicio 3 - `03_modelos.py`
 - Se crearon 2 usuarios y 3 tickets como objetos.
 - Se asignó un técnico y se cambió el estado a `In Progress`.
 - Se intentó un estado inválido (`Estado_Inventado`) y el programa lo rechazó sin excepción no controlada.
 
-_(Aquí va el screenshot de la ejecución: `screenshots/ejercicio3.png`)_
+
 
 ### Ejercicio 4 - UML y esqueletos
 - El diagrama `04_modelo_helpdesk.puml` se renderizó en VS Code con la extensión PlantUML.
 - Los rombos negros quedaron del lado de `Ticket` en las composiciones con `Comment` y `History`.
 - `04_modelos_base.py` se ejecutó mostrando comentarios, historial y artículo asociados correctamente.
 
-_(Aquí va el screenshot del diagrama renderizado: `screenshots/ejercicio4_diagrama.png`)_
+
 
 ### Ejercicio 5 - `05_helpdesk_app/`
 - Ejecutado desde dentro de `05_helpdesk_app` con `python main.py`.
 - Flujo completo sin errores de importación: registrar → asignar técnico → cambiar estado → listar.
 
-_(Aquí va el screenshot de la ejecución: `screenshots/ejercicio5.png`)_
 
 ---
 
